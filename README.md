@@ -1,285 +1,179 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B192C,55:0F766E,100:14B8A6&height=220&section=header&text=VOYAGO&fontSize=74&fontColor=F8FAFC&fontAlign=50&fontAlignY=38&desc=Explore%20India%20Intelligently%20%E2%80%A2%20AI%20Travel%20Companion&descAlign=50&descAlignY=64&descSize=18&animation=scaleIn" width="100%" alt="VOYAGO Hero Banner"/>
-
-<br/>
-
-<a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=680&lines=Your+Personal+AI+Co-Pilot+Across+India.;From+Curated+Landmarks+to+Day-by-Day+Routes.;Real+Places.+Smart+Alerts.+Private+by+Design.;Engineered+for+Speed+on+Android." alt="Dynamic Tagline"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img src="https://img.shields.io/badge/Version-v2.0.0-0F766E?style=flat&logo=github&logoColor=white&labelColor=0B192C" alt="Version v2.0.0"/></a>
-<a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img src="https://img.shields.io/badge/Platform-Android%20APK-3DDC84?style=flat&logo=android&logoColor=white&labelColor=0B192C" alt="Android APK"/></a>
-<a href="https://getvoyago.in"><img src="https://img.shields.io/badge/Portal-getvoyago.in-F59E0B?style=flat&logo=googlechrome&logoColor=white&labelColor=0B192C" alt="Website"/></a>
-<img src="https://img.shields.io/badge/Source-Private%20Showcase-64748B?style=flat&logo=lock&logoColor=white&labelColor=0B192C" alt="Private Source"/>
-
-<br/>
-
-<img src="https://img.shields.io/github/stars/mmmishrikoti/VOYAGO?style=flat&color=14B8A6&labelColor=0B192C&logo=github" alt="GitHub Stars"/>
-<img src="https://img.shields.io/github/downloads/mmmishrikoti/VOYAGO/total?style=flat&color=F59E0B&labelColor=0B192C" alt="Total Downloads"/>
-<img src="https://img.shields.io/github/issues/mmmishrikoti/VOYAGO?style=flat&color=14B8A6&labelColor=0B192C" alt="Open Issues"/>
-<img src="https://img.shields.io/github/last-commit/mmmishrikoti/VOYAGO?style=flat&color=0F766E&labelColor=0B192C" alt="Last Commit"/>
-
-<br/><br/>
-
-<a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img src="https://img.shields.io/badge/GET%20THE%20APK%20(v2.0.0)-0F766E?style=for-the-badge&logo=android&logoColor=white&labelColor=0B192C" alt="Download APK"/></a>
-&nbsp;&nbsp;
-<a href="https://getvoyago.in"><img src="https://img.shields.io/badge/EXPLORE%20WEBSITE-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B192C" alt="Visit Website"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/mmmishrikoti/VOYAGO/releases"><img src="https://img.shields.io/badge/RELEASE%20ARCHIVE-334155?style=for-the-badge&logo=github&logoColor=white&labelColor=0B192C" alt="Release Archive"/></a>
-
-<br/><br/>
-
-<a href="#vision"><kbd>&nbsp;Vision&nbsp;</kbd></a>
-<a href="#capabilities"><kbd>&nbsp;Capabilities&nbsp;</kbd></a>
-<a href="#workflow"><kbd>&nbsp;How It Works&nbsp;</kbd></a>
-<a href="#tour"><kbd>&nbsp;Visual Tour&nbsp;</kbd></a>
-<a href="#architecture"><kbd>&nbsp;Tech Stack&nbsp;</kbd></a>
-<a href="#security"><kbd>&nbsp;Security&nbsp;</kbd></a>
-<a href="#get-started"><kbd>&nbsp;Install&nbsp;</kbd></a>
-<a href="#contact"><kbd>&nbsp;Contact&nbsp;</kbd></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,50:14B8A6,100:F59E0B&height=4&section=header" width="100%" alt="accent divider"/>
-
-<a id="vision"></a>
-## 01 · The Vision
-
-Planning a multi-day journey across India usually means bouncing between scattered blogs, map pins, budget notes, and calendar reminders. **VOYAGO** brings the entire travel lifecycle — from first spark of inspiration to final stop reached — into one focused Android experience.
-
-| Traditional Trip Planning | With VOYAGO |
-| :--- | :--- |
-| Hours piecing together blogs & scattered links | **Structured multi-day itineraries** generated in seconds |
-| Generic photos & outdated landmark lists | **Verified Indian destinations** backed by real Google Places media |
-| Juggling maps, checklists, and notes separately | **Unified live trip mode** with stop tracking, notes & turn-by-turn handoff |
-| Forgotten departures & schedule drift | **Timely, branded Android alerts** across every trip phase |
-
-<br/>
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%"><b>6</b><br/><sub>Curated India<br/>Categories</sub></td>
-    <td align="center" width="25%"><b>AI-Driven</b><br/><sub>Budgets, Stops<br/>& Route ETAs</sub></td>
-    <td align="center" width="25%"><b>Android</b><br/><sub>Native React Native<br/>Experience</sub></td>
-    <td align="center" width="25%"><b>v2.0.0</b><br/><sub>Latest Public<br/>Release</sub></td>
-  </tr>
-</table>
-</div>
-
----
-
-<a id="capabilities"></a>
-## 02 · Core Capabilities
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Intelligent Itinerary Engine</h3>
-      <p>Automatically builds structured, day-by-day travel schedules tailored with estimated budgets, curated stops, and realistic route ETAs.</p>
-      <sub><code>AI Planning</code> · <code>Budgets</code> · <code>ETAs</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Verified Landmark Atlas</h3>
-      <p>Explore handpicked places throughout India enriched with authentic imagery and metadata powered by Google Places API (New).</p>
-      <sub><code>Google Maps Platform</code> · <code>Real Photos</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Active Trip Companion</h3>
-      <p>Follow your trip in real time — check off completed stops, capture travel notes and moments, and launch turn-by-turn navigation seamlessly.</p>
-      <sub><code>Stop Tracking</code> · <code>Moments</code> · <code>Navigation</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Contextual Smart Alerts</h3>
-      <p>Dedicated Android notification channels deliver clear updates for trip kickoff, resume prompts, completion summaries, reminders, and safety alerts.</p>
-      <sub><code>Push Channels</code> · <code>Safety Notices</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Hardened Privacy & Security</h3>
-      <p>Protected from device to API with encrypted Keychain storage, optional biometric lock, strict rate limiting, and Helmet/CSP safeguards.</p>
-      <sub><code>Biometrics</code> · <code>Keychain</code> · <code>Rate Limiting</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Crisp Mobile Engineering</h3>
-      <p>Built on React Native and TypeScript for responsive navigation, uncluttered screens, and smooth transitions tailored for on-the-go travel.</p>
-      <sub><code>React Native</code> · <code>TypeScript</code> · <code>Android</code></sub>
-    </td>
-  </tr>
-</table>
+<a id="top"></a>
 
 <p align="center">
-  <b>Curated Exploration Themes</b><br/><br/>
-  <img src="https://img.shields.io/badge/Heritage-0B192C?style=flat-square" alt="Heritage"/>
-  <img src="https://img.shields.io/badge/Spiritual-0F766E?style=flat-square" alt="Spiritual"/>
-  <img src="https://img.shields.io/badge/Beaches-0284C7?style=flat-square" alt="Beaches"/>
-  <img src="https://img.shields.io/badge/Hills_%26_Nature-15803D?style=flat-square" alt="Hills and Nature"/>
-  <img src="https://img.shields.io/badge/Wildlife-B45309?style=flat-square" alt="Wildlife"/>
-  <img src="https://img.shields.io/badge/Adventure-9A3412?style=flat-square" alt="Adventure"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8F2D56,100:2A1F2D&height=300&section=header&text=VOYAGO&fontSize=86&fontColor=FCEEF1&animation=fadeIn&fontAlignY=36&desc=AI%20Powered%20Smart%20Travel%20Assistant%20for%20Exploring%20India&descSize=20&descAlignY=56&descAlign=50" width="100%" alt="VOYAGO — AI Powered Smart Travel Assistant for Exploring India" />
 </p>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=24&duration=2800&pause=1000&color=8F2D56&center=true&vCenter=true&width=700&height=48&lines=Plans+personalized+multi-day+India+itineraries;24%2B+Indian+landmarks+with+real+Google+Maps+photos;Live+trips%3A+notes%2C+moments%2C+expenses%2C+navigation;Branded+alerts%2C+SOS+dashboard%2C+biometric+lock" alt="VOYAGO highlights: plans personalized multi-day India itineraries, 24+ Indian landmarks with real Google Maps photos, live trips with notes, moments, expenses and navigation, branded alerts, SOS dashboard and biometric lock" />
+</p>
 
-<a id="workflow"></a>
-## 03 · How a Trip Comes to Life
+<p align="center">
+  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-8F2D56?style=for-the-badge&logo=android&logoColor=white" /></a>
+  <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Visit-getvoyago.in-2A1F2D?style=for-the-badge&logo=googlechrome&logoColor=FCEEF1" /></a>
+  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Release v2.0.0" src="https://img.shields.io/badge/Release-v2.0.0-8F2D56?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/mmmishrikoti/VOYAGO?style=for-the-badge&color=2A1F2D&logo=github&logoColor=FCEEF1&label=Stars" />
+  <img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/mmmishrikoti/VOYAGO/total?style=for-the-badge&color=2A1F2D&logo=github&logoColor=FCEEF1&label=Downloads" />
+  <img alt="GitHub Last Commit" src="https://img.shields.io/github/last-commit/mmmishrikoti/VOYAGO?style=for-the-badge&color=2A1F2D&logo=github&logoColor=FCEEF1&label=Last%20Commit" />
+</p>
+
+<p align="center">
+  <a href="#overview"><b>Overview</b></a> · <a href="#screenshots"><b>Screenshots</b></a> · <a href="#features"><b>Features</b></a> · <a href="#tech-stack"><b>Tech Stack</b></a> · <a href="#install"><b>Install</b></a> · <a href="#support"><b>Support</b></a>
+</p>
+
+<a id="overview"></a>
+
+## 🧭 Overview
+
+**VOYAGO** is an AI-powered smart travel assistant for exploring India. Tell it a destination, a duration, a budget and a travel style, and it returns a personalized multi-day itinerary with budgets and route estimates. VOYAGO then stays with you on the road: curated Indian destinations presented with real Google Maps Platform photos, live trip execution with notes, moments and expenses, and branded system notifications that keep every journey on track.
+
+### 🏗️ System architecture
 
 ```mermaid
-flowchart LR
-    A["1. Discover<br/>Browse 6 Indian Categories"] --> B["2. Generate<br/>AI Builds Days, Budget & ETAs"]
-    B --> C["3. Enrich<br/>Google Places Photos & Details"]
-    C --> D["4. Execute<br/>Live Tracking, Notes & Moments"]
-    D --> E["5. Navigate<br/>Google Maps + Smart Alerts"]
+flowchart TB
+    subgraph APP["Android App · React Native 0.85 + TypeScript"]
+        PLANNER["AI Trip Planner<br/>destination · duration<br/>budget · travel style"]
+        LIVE["Live Trip Execution<br/>stops · ETAs · notes<br/>moments · expenses"]
+        SECURE["Keychain JWT storage<br/>Biometric app lock"]
+    end
+
+    WEB["Website & Admin<br/>React · Vite · Tailwind CSS<br/>hosted on Vercel"]
+
+    subgraph SERVER["Backend · Node.js 20.x + Express on Render"]
+        REST["REST API<br/>rate limiting · CORS allowlist<br/>Helmet CSP / HSTS"]
+        AUTH["JWT authentication"]
+        SOCKET["Socket.IO real-time"]
+    end
+
+    subgraph SERVICES["External services"]
+        GMP["Google Maps Platform<br/>Places API (New) · Routes<br/>Directions · Distance Matrix<br/>Geocoding"]
+        AI["OpenRouter AI"]
+        FCM["Firebase Cloud Messaging"]
+        MAIL["Resend Email"]
+        DB[("MongoDB + Mongoose")]
+    end
+
+    NOTIF["On-device Notifee channels<br/>Trips · Emergency & Safety<br/>Account & Security · News & Updates"]
+
+    PLANNER -->|"itinerary request / response"| REST
+    LIVE -->|"trip state"| REST
+    LIVE -->|"real-time sync"| SOCKET
+    SECURE -.->|"JWT bearer token"| REST
+    WEB --> REST
+    REST --> AUTH
+    AUTH --> DB
+    REST --> AI
+    REST --> GMP
+    REST --> MAIL
+    REST --> FCM
+    FCM -->|"push"| NOTIF
 ```
 
-From picking a theme to stepping out the door, every step feeds into the next — keeping planning lightweight and on-road execution effortless.
+<a id="screenshots"></a>
 
----
-
-<a id="tour"></a>
-## 04 · Visual Tour
-
-**Chapter A — Discover & Decide**
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="./screenshots/home.jpg" width="215" alt="VOYAGO Home Screen"/><br/>
-      <b>Home</b><br/>
-      <sub>Personalized starting hub</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="./screenshots/explore.jpg" width="215" alt="VOYAGO Explore Screen"/><br/>
-      <b>Explore</b><br/>
-      <sub>Browse curated categories</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="./screenshots/place-details.jpg" width="215" alt="VOYAGO Place Details Screen"/><br/>
-      <b>Place Details</b><br/>
-      <sub>Real imagery & key info</sub>
-    </td>
-  </tr>
-</table>
-</div>
-
-**Chapter B — Plan & Experience**
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="./screenshots/trips.jpg" width="215" alt="VOYAGO My Trips Screen"/><br/>
-      <b>My Trips</b><br/>
-      <sub>Saved & active journeys</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="./screenshots/trip-detail.jpg" width="215" alt="VOYAGO Trip Plan Screen"/><br/>
-      <b>Trip Plan</b><br/>
-      <sub>Day-wise stops, notes & ETAs</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="./screenshots/profile.jpg" width="215" alt="VOYAGO Profile Screen"/><br/>
-      <b>Profile</b><br/>
-      <sub>Preferences & security controls</sub>
-    </td>
-  </tr>
-</table>
-</div>
-
----
-
-<a id="architecture"></a>
-## 05 · Technology Stack
-
-| Layer | Technologies | Role |
-| :--- | :--- | :--- |
-| **Mobile Client** | React Native, TypeScript, Tailwind | Fast, structured Android UI & client logic |
-| **Build & Tooling** | Android Studio | Native packaging, testing & APK distribution |
-| **Backend & API** | Node.js, Express | Request orchestration, planning & security middleware |
-| **Data & Cloud** | MongoDB, Firebase | Persistent records & cloud services |
-| **Maps & Media** | Google Maps Platform, Places API (New) | Real landmark data, photos & navigation handoff |
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React_Native-1E293B?style=flat&logo=react&logoColor=61DAFB" alt="React Native"/>
-  <img src="https://img.shields.io/badge/Tailwind-1E293B?style=flat&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind"/>
-  <img src="https://img.shields.io/badge/Android_Studio-1E293B?style=flat&logo=androidstudio&logoColor=3DDC84" alt="Android Studio"/>
-  <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-1E293B?style=flat&logo=express&logoColor=FFFFFF" alt="Express"/>
-  <img src="https://img.shields.io/badge/MongoDB-1E293B?style=flat&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Firebase-1E293B?style=flat&logo=firebase&logoColor=DD2C00" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/Google_Maps-1E293B?style=flat&logo=googlemaps&logoColor=4285F4" alt="Google Maps"/>
-</div>
-
----
-
-<a id="security"></a>
-## 06 · Privacy & Security Posture
-
-Security is treated as a core feature rather than an afterthought:
-
-- [x] **Encrypted Keychain Token Storage** — Sensitive session tokens stay protected in hardware-backed storage.
-- [x] **Biometric Lock** — Optional fingerprint/device-level gating before opening your trips.
-- [x] **Strict API Rate Limiting** — Guards backend services against abuse and traffic spikes.
-- [x] **Helmet & CSP Hardening** — Defends HTTP responses with modern browser/header security policies.
-
-> [!NOTE]
-> **Showcase Repository:** Source code for VOYAGO is kept private. This repository exists exclusively to present product features, architecture overview, screenshots, and official Android releases.
-
----
-
-<a id="get-started"></a>
-## 07 · Get Started on Android
+## 📸 Screenshots
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <h3>Step 1</h3>
-      <p>Head to the <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><b>Latest Release (v2.0.0)</b></a> page.</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>Step 2</h3>
-      <p>Download <b><code>VOYAGO-shareable.apk</code></b> directly to your phone.</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>Step 3</h3>
-      <p>Open the downloaded file and tap <b>Install</b> to begin planning.</p>
-    </td>
+    <td align="center" width="33%"><img src="./screenshots/splash.jpg" width="220" alt="VOYAGO splash and authentication screen" /><br /><sub><b>Splash / Auth</b><br />LogoMark squircle UI</sub></td>
+    <td align="center" width="33%"><img src="./screenshots/home.jpg" width="220" alt="VOYAGO home screen" /><br /><sub><b>Home</b><br />AI planner hero, Active Trip card, Popular Destinations</sub></td>
+    <td align="center" width="33%"><img src="./screenshots/explore.jpg" width="220" alt="VOYAGO explore screen" /><br /><sub><b>Explore</b><br />Category chips and curated India places</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="./screenshots/place-details.jpg" width="220" alt="VOYAGO place details screen" /><br /><sub><b>Place Details</b><br />Google Places photo, quick info, Navigate &amp; Plan trip</sub></td>
+    <td align="center" width="33%"><img src="./screenshots/trips.jpg" width="220" alt="VOYAGO my trips screen" /><br /><sub><b>My Trips</b><br />Destination photos and status filters</sub></td>
+    <td align="center" width="33%"><img src="./screenshots/profile.jpg" width="220" alt="VOYAGO profile and settings screen" /><br /><sub><b>Profile &amp; Settings</b></sub></td>
   </tr>
 </table>
 
-<details>
-  <summary><b>Quick Installation Notes & FAQ</b></summary>
-  <br/>
-  <ul>
-    <li><b>"Install unknown apps" prompt?</b> Because this build is distributed directly via GitHub Releases, Android may ask for one-time permission for your browser or file manager.</li>
-    <li><b>Checking for updates?</b> Bookmark the <a href="https://github.com/mmmishrikoti/VOYAGO/releases">Release Archive</a> or click <b>Watch → Custom → Releases</b> on this repository to get notified.</li>
-    <li><b>Need help?</b> Reach out via email below with your device model and a short description.</li>
-  </ul>
-</details>
+<a id="features"></a>
 
----
+## ✨ Key Features
 
-<a id="contact"></a>
-<div align="center">
+- 🤖 **AI trip planner** — describe a destination, duration, budget and travel style, and get a personalized multi-day itinerary with budgets and route estimates.
+- 🇮🇳 **Curated India, 24+ landmarks** — six categories (Heritage, Spiritual, Beaches, Hills & Nature, Wildlife, Adventure), each place shown with real photos from the Google Maps Platform Places API (New).
+- 🧭 **Live trip execution** — completed stops, ETAs and distances, notes, memories, expenses and Google Maps turn-by-turn navigation while you travel.
+- 🔔 **Branded Android notifications** — dedicated channels for Trips, Emergency & Safety, Account & Security and News & Updates, powered by Notifee and Firebase Cloud Messaging.
+- 🆘 **Emergency SOS dashboard** — personal emergency contacts and regional helplines in one place.
+- 🔐 **Security by design** — keychain-encrypted JWT storage, biometric app lock, API rate limiting, a CORS allowlist and Helmet-powered CSP/HSTS hardening.
 
-## Connect & Support
+### Notification channels
 
-<a href="https://getvoyago.in"><img src="https://img.shields.io/badge/Official_Site-getvoyago.in-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B192C" alt="Website"/></a>
-&nbsp;&nbsp;
-<a href="mailto:support@getvoyago.in"><img src="https://img.shields.io/badge/Email-support%40getvoyago.in-F59E0B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B192C" alt="Support Email"/></a>
+| Channel | What arrives here |
+| --- | --- |
+| 🔔 Trips | Trip reminders, stop ETAs and itinerary updates |
+| 🆘 Emergency & Safety | SOS alerts and safety notices |
+| 🔐 Account & Security | Sign-in and account-security alerts |
+| 📰 News & Updates | Product news and release updates |
 
-<br/><br/>
-<sub>&copy; VOYAGO &mdash; All Rights Reserved. Source code is proprietary and not publicly licensed.</sub>
+### 🔐 Security highlights
 
-</div>
+| Control | What it protects |
+| --- | --- |
+| Keychain-encrypted JWT storage | Session tokens are kept in encrypted device keychain storage via `react-native-keychain`, never in plain app storage |
+| Biometric app lock | The app unlocks only with the device's registered biometrics |
+| API rate limiting | Backend endpoints throttle abusive or runaway request volume |
+| CORS allowlist | Only explicitly allowlisted origins may call the API |
+| Helmet CSP / HSTS | Responses carry a strict Content-Security-Policy and HSTS headers |
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:14B8A6,50:0F766E,100:0B192C&height=100&section=footer&text=Plan%20Smarter.%20Travel%20Deeper.&fontSize=20&fontColor=F8FAFC&fontAlignY=55" width="100%" alt="VOYAGO Footer Banner"/>
+<a id="tech-stack"></a>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,mongodb,firebase,tailwind,vite,github,vercel&perline=10" alt="Tech stack icons: React, TypeScript, Node.js, Express, MongoDB, Firebase, Tailwind CSS, Vite, GitHub, Vercel" />
+</p>
+
+| Layer | Technologies |
+| --- | --- |
+| 📱 Android app | React Native 0.85 · TypeScript · React Navigation · Reanimated · React Native Paper · Vector Icons · react-native-keychain · Notifee · Firebase Messaging & Analytics |
+| ⚙️ Backend | Node.js 20.x · Express · MongoDB + Mongoose · Socket.IO · Resend Email · OpenRouter AI |
+| 🗺️ Google Maps Platform | Places API (New) · Routes API · Directions API · Distance Matrix API · Geocoding API |
+| 🌐 Website & admin | React · Vite · Tailwind CSS |
+| 🚀 Hosting | Render (backend) · Vercel (website) |
+
+<a id="install"></a>
+
+## 📲 Install on Android in 30 seconds
+
+VOYAGO ships as **`VOYAGO-shareable.apk`**, a ready-to-install release build attached to the latest GitHub Release. No build tools, no dependencies, no setup.
+
+| Step | Action |
+| --- | --- |
+| 1️⃣ **Download** | Open [Releases → latest](https://github.com/mmmishrikoti/VOYAGO/releases/latest) (v2.0.0) and download `VOYAGO-shareable.apk`. |
+| 2️⃣ **Allow** | Tap the downloaded file. If Android asks, allow installs from your browser or Files app for this one install. |
+| 3️⃣ **Install** | Tap **Install**, then **Open**. Create an account or sign in, and enable biometric app lock if you like. |
+| 4️⃣ **Plan** | Pick a destination, duration, budget and travel style — your itinerary is ready in seconds. |
+
+> ℹ️ The APK is the shareable build of the app. This showcase repository does not include the app's source code or build instructions.
+
+<a id="support"></a>
+
+## 💬 Support
+
+Need a hand with VOYAGO, found a bug, or want to share feedback from your latest trip?
+
+- 📧 **Email** — [support@getvoyago.in](mailto:support@getvoyago.in)
+- 🌐 **Website** — [getvoyago.in](https://getvoyago.in)
+- 👤 **Author** — [@mmmishrikoti on GitHub](https://github.com/mmmishrikoti)
+
+<p align="center">
+  <a href="mailto:support@getvoyago.in"><img alt="Email support@getvoyago.in" src="https://img.shields.io/badge/Email-support@getvoyago.in-8F2D56?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Website-getvoyago.in-2A1F2D?style=for-the-badge&logo=googlechrome&logoColor=FCEEF1" /></a>
+  <a href="https://github.com/mmmishrikoti"><img alt="GitHub mmmishrikoti" src="https://img.shields.io/badge/GitHub-mmmishrikoti-8F2D56?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <a href="#top">⬆ Back to top</a>
+</p>
+
+<p align="center">
+  <sub>© 2026 <b>VOYAGO</b> · AI Powered Smart Travel Assistant for Exploring India · Crafted by <a href="https://github.com/mmmishrikoti">@mmmishrikoti</a></sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A1F2D,100:8F2D56&height=180&section=footer&text=Safe%20travels!&fontSize=44&fontColor=FCEEF1&animation=fadeIn&fontAlignY=60" width="100%" alt="VOYAGO — safe travels!" />
+</p>

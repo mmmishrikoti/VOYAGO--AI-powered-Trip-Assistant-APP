@@ -1,23 +1,23 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8F2D56,100:2A1F2D&height=300&section=header&text=VOYAGO&fontSize=86&fontColor=FCEEF1&animation=fadeIn&fontAlignY=36&desc=AI%20Powered%20Smart%20Travel%20Assistant%20for%20Exploring%20India&descSize=20&descAlignY=56&descAlign=50" width="100%" alt="VOYAGO — AI Powered Smart Travel Assistant for Exploring India" />
+  <img src="./assets/voyago-banner.png" width="100%" alt="VOYAGO — AI-Powered Trip Assistant APP" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=24&duration=2800&pause=1000&color=8F2D56&center=true&vCenter=true&width=700&height=48&lines=Plans+personalized+multi-day+India+itineraries;24%2B+Indian+landmarks+with+real+Google+Maps+photos;Live+trips%3A+notes%2C+moments%2C+expenses%2C+navigation;Branded+alerts%2C+SOS+dashboard%2C+biometric+lock" alt="VOYAGO highlights: plans personalized multi-day India itineraries, 24+ Indian landmarks with real Google Maps photos, live trips with notes, moments, expenses and navigation, branded alerts, SOS dashboard and biometric lock" />
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=24&duration=2800&pause=1000&color=0099CC&center=true&vCenter=true&width=700&height=48&lines=Plans+personalized+multi-day+India+itineraries;24%2B+Indian+landmarks+with+real+Google+Maps+photos;Live+trips%3A+notes%2C+moments%2C+expenses%2C+navigation;Branded+alerts%2C+SOS+dashboard%2C+biometric+lock" alt="VOYAGO highlights: plans personalized multi-day India itineraries, 24+ Indian landmarks with real Google Maps photos, live trips with notes, moments, expenses and navigation, branded alerts, SOS dashboard and biometric lock" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-8F2D56?style=for-the-badge&logo=android&logoColor=white" /></a>
-  <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Visit-getvoyago.in-2A1F2D?style=for-the-badge&logo=googlechrome&logoColor=FCEEF1" /></a>
-  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Release v2.0.0" src="https://img.shields.io/badge/Release-v2.0.0-8F2D56?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-0099CC?style=for-the-badge&logo=android&logoColor=white" /></a>
+  <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Visit-getvoyago.in-1A1A1F?style=for-the-badge&logo=googlechrome&logoColor=48CAE4" /></a>
+  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Release v2.0.0" src="https://img.shields.io/badge/Release-v2.0.0-0099CC?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/mmmishrikoti/VOYAGO?style=for-the-badge&color=2A1F2D&logo=github&logoColor=FCEEF1&label=Stars" />
-  <img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/mmmishrikoti/VOYAGO/total?style=for-the-badge&color=2A1F2D&logo=github&logoColor=FCEEF1&label=Downloads" />
-  <img alt="GitHub Last Commit" src="https://img.shields.io/github/last-commit/mmmishrikoti/VOYAGO?style=for-the-badge&color=2A1F2D&logo=github&logoColor=FCEEF1&label=Last%20Commit" />
+  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/mmmishrikoti/VOYAGO?style=for-the-badge&color=1A1A1F&logo=github&logoColor=48CAE4&label=Stars" />
+  <img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/mmmishrikoti/VOYAGO/total?style=for-the-badge&color=1A1A1F&logo=github&logoColor=48CAE4&label=Downloads" />
+  <img alt="GitHub Last Commit" src="https://img.shields.io/github/last-commit/mmmishrikoti/VOYAGO?style=for-the-badge&color=1A1A1F&logo=github&logoColor=48CAE4&label=Last%20Commit" />
 </p>
 
 <p align="center">
@@ -33,6 +33,7 @@
 ### 🏗️ System architecture
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#1A1A1F', 'primaryColor': '#0E3A4D', 'primaryTextColor': '#E8F7FC', 'primaryBorderColor': '#48CAE4', 'lineColor': '#0099CC', 'secondaryColor': '#0077B6', 'tertiaryColor': '#1A1A1F', 'clusterBkg': '#121820', 'clusterBorder': '#0099CC', 'edgeLabelBackground': '#0E3A4D'}}}%%
 flowchart TB
     subgraph APP["Android App · React Native 0.85 + TypeScript"]
         PLANNER["AI Trip Planner<br/>destination · duration<br/>budget · travel style"]
@@ -161,9 +162,9 @@ Need a hand with VOYAGO, found a bug, or want to share feedback from your latest
 - 👤 **Author** — [@mmmishrikoti on GitHub](https://github.com/mmmishrikoti)
 
 <p align="center">
-  <a href="mailto:support@getvoyago.in"><img alt="Email support@getvoyago.in" src="https://img.shields.io/badge/Email-support@getvoyago.in-8F2D56?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Website-getvoyago.in-2A1F2D?style=for-the-badge&logo=googlechrome&logoColor=FCEEF1" /></a>
-  <a href="https://github.com/mmmishrikoti"><img alt="GitHub mmmishrikoti" src="https://img.shields.io/badge/GitHub-mmmishrikoti-8F2D56?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:support@getvoyago.in"><img alt="Email support@getvoyago.in" src="https://img.shields.io/badge/Email-support@getvoyago.in-0099CC?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Website-getvoyago.in-1A1A1F?style=for-the-badge&logo=googlechrome&logoColor=48CAE4" /></a>
+  <a href="https://github.com/mmmishrikoti"><img alt="GitHub mmmishrikoti" src="https://img.shields.io/badge/GitHub-mmmishrikoti-0099CC?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
@@ -171,9 +172,9 @@ Need a hand with VOYAGO, found a bug, or want to share feedback from your latest
 </p>
 
 <p align="center">
-  <sub>© 2026 <b>VOYAGO</b> · AI Powered Smart Travel Assistant for Exploring India · Crafted by <a href="https://github.com/mmmishrikoti">@mmmishrikoti</a></sub>
+  <sub>© 2026 <b>VOYAGO</b> · AI-Powered Trip Assistant APP · Crafted by <a href="https://github.com/mmmishrikoti">@mmmishrikoti</a></sub>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A1F2D,100:8F2D56&height=180&section=footer&text=Safe%20travels!&fontSize=44&fontColor=FCEEF1&animation=fadeIn&fontAlignY=60" width="100%" alt="VOYAGO — safe travels!" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1F,50:0077B6,100:48CAE4&height=180&section=footer&text=Safe%20travels!&fontSize=44&fontColor=E8F7FC&animation=fadeIn&fontAlignY=60" width="100%" alt="VOYAGO — safe travels!" />
 </p>

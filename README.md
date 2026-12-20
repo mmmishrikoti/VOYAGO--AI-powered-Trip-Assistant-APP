@@ -9,13 +9,7 @@
 <p align="center">
   <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-0099CC?style=for-the-badge&logo=android&logoColor=white" /></a>
   <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Visit-getvoyago.in-1A1A1F?style=for-the-badge&logo=googlechrome&logoColor=48CAE4" /></a>
-  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Release v2.0.0" src="https://img.shields.io/badge/Release-v2.0.0-0099CC?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/mmmishrikoti/VOYAGO?style=for-the-badge&color=1A1A1F&logo=github&logoColor=48CAE4&label=Stars" />
-  <img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/mmmishrikoti/VOYAGO/total?style=for-the-badge&color=1A1A1F&logo=github&logoColor=48CAE4&label=Downloads" />
-  <img alt="GitHub Last Commit" src="https://img.shields.io/github/last-commit/mmmishrikoti/VOYAGO?style=for-the-badge&color=1A1A1F&logo=github&logoColor=48CAE4&label=Last%20Commit" />
+  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Release v1.0.0" src="https://img.shields.io/badge/Release-v1.0.0-0099CC?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
@@ -141,7 +135,7 @@ VOYAGO ships as **`VOYAGO-shareable.apk`**, a ready-to-install release build att
 
 | Step | Action |
 | --- | --- |
-| 1️⃣ **Download** | Open [Releases → latest](https://github.com/mmmishrikoti/VOYAGO/releases/latest) (v2.0.0) and download `VOYAGO-shareable.apk`. |
+| 1️⃣ **Download** | Open [Releases → latest](https://github.com/mmmishrikoti/VOYAGO/releases/latest) (v1.0.0) and download `VOYAGO.apk`. |
 | 2️⃣ **Allow** | Tap the downloaded file. If Android asks, allow installs from your browser or Files app for this one install. |
 | 3️⃣ **Install** | Tap **Install**, then **Open**. Create an account or sign in, and enable biometric app lock if you like. |
 | 4️⃣ **Plan** | Pick a destination, duration, budget and travel style — your itinerary is ready in seconds. |
@@ -154,12 +148,12 @@ VOYAGO ships as **`VOYAGO-shareable.apk`**, a ready-to-install release build att
 
 Need a hand with VOYAGO, found a bug, or want to share feedback from your latest trip?
 
-- 📧 **Email** — [support@getvoyago.in](mailto:support@getvoyago.in)
+- 📧 **Email** — [voyagotravelsandtrips@gmail.com](mailto:voyagotravelsandtrips@gmail.com)
 - 🌐 **Website** — [getvoyago.in](https://getvoyago.in)
 - 👤 **Author** — [@mmmishrikoti on GitHub](https://github.com/mmmishrikoti)
 
 <p align="center">
-  <a href="mailto:support@getvoyago.in"><img alt="Email support@getvoyago.in" src="https://img.shields.io/badge/Email-support@getvoyago.in-0099CC?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:voyagotravelsandtrips@gmail.com"><img alt="Email voyagotravelsandtrips@gmail.com" src="https://img.shields.io/badge/Email-voyagotravelsandtrips@gmail.com-0099CC?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Website-getvoyago.in-1A1A1F?style=for-the-badge&logo=googlechrome&logoColor=48CAE4" /></a>
   <a href="https://github.com/mmmishrikoti"><img alt="GitHub mmmishrikoti" src="https://img.shields.io/badge/GitHub-mmmishrikoti-0099CC?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>

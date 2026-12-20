@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="voyago-banner.png" width="100%" alt="VOYAGO — AI-Powered Trip Assistant APP" />
+  <img src="file:///c%3A/Users/Asus/.gemini/antigravity/brain/893edf51-5dda-4cdc-9844-aff7282fa5eb/voyago-banner.png" width="100%" alt="VOYAGO — AI-Powered Trip Assistant APP" />
 </p>
 
 <p align="center">

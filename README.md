@@ -79,14 +79,12 @@ flowchart TB
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="./screenshots/splash.jpg" width="220" alt="VOYAGO splash and authentication screen" /><br /><sub><b>Splash / Auth</b><br />LogoMark squircle UI</sub></td>
-    <td align="center" width="33%"><img src="./screenshots/home.jpg" width="220" alt="VOYAGO home screen" /><br /><sub><b>Home</b><br />AI planner hero, Active Trip card, Popular Destinations</sub></td>
-    <td align="center" width="33%"><img src="./screenshots/explore.jpg" width="220" alt="VOYAGO explore screen" /><br /><sub><b>Explore</b><br />Category chips and curated India places</sub></td>
+    <td align="center" width="33%"><img src="<img width="540" height="1084" alt="01-splash" src="https://github.com/user-attachments/assets/7ad33bce-a3ab-4740-be76-91bf718b0348" /> <img width="540" height="1084" alt="02-auth" src="https://github.com/user-attachments/assets/88af4537-5a1f-4884-a0fe-724be49b5449" /> " width="220" alt="VOYAGO splash and authentication screen" /><br /><sub><b>Splash / Auth</b><br />LogoMark squircle UI</sub></td>
+    <td align="center" width="33%"><img src=" <img width="540" height="1084" alt="03-home" src="https://github.com/user-attachments/assets/8318bf3b-5e54-4c61-977c-51b061e046a5" />" width="220" alt="VOYAGO home screen" /><br /><sub><b>Home</b><br />AI planner hero, Active Trip card, Popular Destinations</sub></td>
+    <td align="center" width="33%"><img src="<img width="540" height="1084" alt="04-explore" src="https://github.com/user-attachments/assets/3b20a274-bbf3-4880-88ed-0aef812fc171" />" width="220" alt="VOYAGO explore screen" /><br /><sub><b>Explore</b><br />Category chips and curated India places</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><img src="./screenshots/place-details.jpg" width="220" alt="VOYAGO place details screen" /><br /><sub><b>Place Details</b><br />Google Places photo, quick info, Navigate &amp; Plan trip</sub></td>
-    <td align="center" width="33%"><img src="./screenshots/trips.jpg" width="220" alt="VOYAGO my trips screen" /><br /><sub><b>My Trips</b><br />Destination photos and status filters</sub></td>
-    <td align="center" width="33%"><img src="./screenshots/profile.jpg" width="220" alt="VOYAGO profile and settings screen" /><br /><sub><b>Profile &amp; Settings</b></sub></td>
+    <td align="center" width="33%"><img src="<img width="540" height="1084" alt="05-trips" src="https://github.com/user-attachments/assets/2c08bf4d-32eb-4f43-af93-32471754853c" />" width="220" alt="VOYAGO my trips screen" /><br /><sub><b>My Trips</b><br />Destination photos and status filters</sub></td>
   </tr>
 </table>
 

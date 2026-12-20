@@ -1,5 +1,3 @@
-<img width="540" height="1084" alt="02-auth" src="https://github.com/user-attachments/assets/628e631e-bf12-4c43-ae5c-648ec00e88cb" /><a id="top"></a>
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9f6bd99d-0be9-464f-b2fa-d65878ffb81d" width="100%" alt="VOYAGO — AI-Powered Trip Assistant APP" />
 </p>

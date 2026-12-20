@@ -7,7 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-0099CC?style=for-the-badge&logo=android&logoColor=white" /></a>
+  <a href="https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME">
+  <img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Download-0099CC?style=for-the-badge&logo=googleplay&logoColor=white" />
+</a>
   <a href="https://getvoyago.in"><img alt="Visit getvoyago.in" src="https://img.shields.io/badge/Visit-getvoyago.in-1A1A1F?style=for-the-badge&logo=googlechrome&logoColor=48CAE4" /></a>
   <a href="https://github.com/mmmishrikoti/VOYAGO/releases/latest"><img alt="Release v1.0.0" src="https://img.shields.io/badge/Release-v1.0.0-0099CC?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>

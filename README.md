@@ -131,20 +131,25 @@ flowchart TB
 
 <a id="install"></a>
 
-## 📲 Install on Android in 30 seconds
+<a id="install"></a>
 
-VOYAGO ships as **`VOYAGO-shareable.apk`**, a ready-to-install release build attached to the latest GitHub Release. No build tools, no dependencies, no setup.
+## 📲 Install on Android
+
+VOYAGO is available to download on **Google Play** — no manual setup required.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME">
+    <img alt="Get it on Google Play" src="https://img.shields.io/badge/GET%20IT%20ON-Google%20Play-1A1A1F?style=for-the-badge&logo=googleplay&logoColor=48CAE4" />
+  </a>
+</p>
 
 | Step | Action |
 | --- | --- |
-| 1️⃣ **Download** | Open [Releases → latest](https://github.com/mmmishrikoti/VOYAGO/releases/latest) (v1.0.0) and download `VOYAGO.apk`. |
-| 2️⃣ **Allow** | Tap the downloaded file. If Android asks, allow installs from your browser or Files app for this one install. |
-| 3️⃣ **Install** | Tap **Install**, then **Open**. Create an account or sign in, and enable biometric app lock if you like. |
-| 4️⃣ **Plan** | Pick a destination, duration, budget and travel style — your itinerary is ready in seconds. |
+| 1️⃣ **Download** | Open [VOYAGO on Google Play](https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME) and tap **Install**. |
+| 2️⃣ **Sign In** | Open the app, create an account or sign in, and enable biometric app lock if you like. |
+| 3️⃣ **Plan** | Pick a destination, duration, budget and travel style — your itinerary is ready in seconds. |
 
-> ℹ️ The APK is the shareable build of the app. This showcase repository does not include the app's source code or build instructions.
-
-<a id="support"></a>
+> ℹ️ This showcase repository does not include the app's source code.
 
 ## 💬 Support
 

@@ -1,4 +1,4 @@
-<a id="top"></a>
+<img width="540" height="1084" alt="02-auth" src="https://github.com/user-attachments/assets/628e631e-bf12-4c43-ae5c-648ec00e88cb" /><a id="top"></a>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9f6bd99d-0be9-464f-b2fa-d65878ffb81d" width="100%" alt="VOYAGO — AI-Powered Trip Assistant APP" />
@@ -79,12 +79,13 @@ flowchart TB
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/7ad33bce-a3ab-4740-be76-91bf718b0348" src="https://github.com/user-attachments/assets/88af4537-5a1f-4884-a0fe-724be49b5449" /> " width="220" alt="VOYAGO splash and authentication screen" /><br /><sub><b>Splash / Auth</b><br />LogoMark squircle UI</sub></td>
-    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/8318bf3b-5e54-4c61-977c-51b061e046a5" />" width="220" alt="VOYAGO home screen" /><br /><sub><b>Home</b><br />AI planner hero, Active Trip card, Popular Destinations</sub></td>
+    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/7ad33bce-a3ab-4740-be76-91bf718b0348" src="https://github.com/user-attachments/assets/88af4537-5a1f-4884-a0fe-724be49b5449" /> <br /><sub><b>Splash Screen</b><br />LogoMark squircle UI</sub></td>
+    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/f35f474e-20da-4b6a-b58c-6343d429c21f"/><br /><sub><b>Auth Screen</b><br />Login, Register and Sign-in with Google screens</sub></td>
+    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/8318bf3b-5e54-4c61-977c-51b061e046a5" /><br /><sub><b>Home</b><br />AI planner hero, Active Trip card, Popular Destinations</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/3b20a274-bbf3-4880-88ed-0aef812fc171" />" width="220" alt="VOYAGO explore screen" /><br /><sub><b>Explore</b><br />Category chips and curated India places</sub></td>
-    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/2c08bf4d-32eb-4f43-af93-32471754853c" />" width="220" alt="VOYAGO my trips screen" /><br /><sub><b>My Trips</b><br />Destination photos and status filters</sub></td>
+    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/3b20a274-bbf3-4880-88ed-0aef812fc171" /><br /><sub><b>Explore</b><br />Category chips and curated India places</sub></td>
+    <td align="center" width="33%"><img src="https://github.com/user-attachments/assets/2c08bf4d-32eb-4f43-af93-32471754853c" /><br /><sub><b>My Trips</b><br />Destination photos and status filters</sub></td>
   </tr>
 </table>
 
